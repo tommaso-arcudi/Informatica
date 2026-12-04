@@ -1,3 +1,18 @@
 {% extends "base.html" %}
 {%block contenuto%}
+    <div class="titoloprincipale">CommunityFoto</div>
+    <div class="sottotitolo">SCATTA. CREA. CONDIVIDI.</div>
+    <div class="sottotitolo">Tutto in un unico sito.</div>
+
+    <!-- BENVENUTO -->
+    <div class="benvenuto">
+        <h3 class="titolo">Benvenuto su CommunityFoto!</h3>
+        <p>Qui puoi caricare i tuoi scatti migliori, organizzare i tuoi album personali e scoprire le foto dei tuoi amici.</p>
+    </div>
+ 
+    <div class="rigaimmagini">
+      <img class="immagine" src="{{ url_for('static', filename='natura.jpg') }}" alt="immagine natura">
+      <img class="immagine" src="{{ url_for('static', filename='ponte.jpg') }}" alt="immagine ponte">
+      <img class="immagine" src="{{ url_for('static', filename='riccio.jpg') }}" alt="immagine riccio">
+    </div>
 {% endblock %}
